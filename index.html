@@ -1,5 +1,6 @@
 
 <!DOCTYPE html>
+<<<<<<< HEAD
 <html>
 <head>
     <title>My Website</title>
@@ -9,5 +10,45 @@
     <button>Click me!</button>
     <a href="https://www.google.com">Visit to Google</a>
 
+=======
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="text-center">Welcome to My Website</h1>
+    <p class="text-center1">This is a simple paragraph.</p>
+
+    <input type="text" placeholder="Enter your name">
+
+    <button onclick="submitForm()" class="btn btn-primary">Submit</button>
+    <button onclick="resetForm()" class="btn btn-secondary">Reset</button>
+
+    <div>
+        <button onclick="subscribe()" class="btn btn-success">Subscribe</button>
+        <button onclick="unsubscribe()" class="btn btn-danger">Unsubscribe</button>
+    </div>
+
+    <script>
+        function submitForm() {
+            const name = document.querySelector('input').value;
+            alert('Hello, ' + name + '!');
+        }
+
+        function resetForm() {
+            document.querySelector('input').value = '';
+        }
+
+        function subscribe() {
+            alert('Thank you for subscribing!');
+        }
+
+        function unsubscribe() {
+            alert('You have unsubscribed.');
+        }
+    </script>
+>>>>>>> 24f7356 (Add wesite with docker and git hub action)
 </body>
 </html>
